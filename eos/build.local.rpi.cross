@@ -3,7 +3,7 @@
 kiwi-boxbuild \
     --debug \
     --profile RPIStandard \
-    --box universal \
+    --box tumbleweed \
     --box-memory 4g \
     --machine virt \
     --no-accel \
