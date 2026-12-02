@@ -1,0 +1,19 @@
+#!/bin/bash
+
+kiwi-boxbuild \
+    --debug \
+    --profile RPIStandard \
+    --box universal \
+    --box-memory 4g \
+    --machine virt \
+    --no-accel \
+    --box-smp-cpus 1 \
+    --cpu cortex-a57 \
+    --aarch64 \
+kiwi \
+    --description . \
+    --target-dir mypi \
+    --set-repo https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss \
+    --add-repo obs://home:marcus.schaefer:delta_containers/containers_tw \
+    --add-repo obs://home:marcus.schaefer:EOS/TW \
+    --add-repo obs://Virtualization:Appliances:Builder/openSUSE_Tumbleweed

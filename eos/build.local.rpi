@@ -1,14 +1,14 @@
 #!/bin/bash
 
-kiwi-ng \
+kiwi-boxbuild \
     --debug \
     --profile RPI \
-system boxbuild \
+    --box-debug \
     --box universal \
     --box-memory 3g \
     --machine virt \
     --cpu host \
--- \
+kiwi \
     --description . \
     --target-dir myeos \
     --set-repo https://download.opensuse.org/ports/aarch64/tumbleweed/repo/oss \
