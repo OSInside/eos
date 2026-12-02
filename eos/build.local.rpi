@@ -1,9 +1,7 @@
 #!/bin/bash
 
 kiwi-boxbuild \
-    --debug \
     --profile RPI \
-    --box-debug \
     --box tumbleweed \
     --box-memory 3g \
     --machine virt \
